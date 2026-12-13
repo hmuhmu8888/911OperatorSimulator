@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c33f766b8e3c571438e8ac1e09370f01, type: 3}
+  m_Name: Silent
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  dialogueLines:
+  - ............
+  - ............
+  - ............
+  - ............
+  - ............
+  - ............
+  - ............
+  - '[CALL END]'
+  choises:
+  - dialogueIndex: 0
+    choises:
+    - hello? anyone here?
+    - if you can't talk, please press any digit on your phone
+    - '[HANG UP]'
+    nextDialogueIndexes: 010000000100000007000000
+  - dialogueIndex: 1
+    choises:
+    - if you can't talk, please press any digit on your phone
+    - hello? anyone here?
+    - '[HANG UP]'
+    nextDialogueIndexes: 020000000200000007000000
+  - dialogueIndex: 2
+    choises:
+    - hello? anyone here?
+    - if you can't talk, please press any digit on your phone
+    - '[HANG UP]'
+    nextDialogueIndexes: 030000000300000007000000
+  - dialogueIndex: 3
+    choises:
+    - if you can't talk, please press any digit on your phone
+    - hello? anyone here?
+    - '[HANG UP]'
+    nextDialogueIndexes: 040000000400000007000000
+  - dialogueIndex: 4
+    choises:
+    - hello? anyone here?
+    - if you can't talk, please press any digit on your phone
+    - '[HANG UP]'
+    nextDialogueIndexes: 050000000500000007000000
+  - dialogueIndex: 5
+    choises:
+    - if you can't talk, please press any digit on your phone
+    - hello? anyone here?
+    - '[HANG UP]'
+    nextDialogueIndexes: 060000000600000007000000
+  - dialogueIndex: 6
+    choises:
+    - '[HANG UP]'
+    nextDialogueIndexes: 07000000
+  typingSpeed: 0.05
+  voicePitch: 1
+  voiceSound: {fileID: 0}
+  autoProgressLines: 0101010101010101
+  autoProgressDelay: 1.5
+  isAddress: 0000000000000000
+  plusReputation: 0000000000000000
+  minusReputation: 0000000000000000
+  isBad: 0000000000000000
+  noAddress: 0000000000000000
+  hangUp: 0000000000000001

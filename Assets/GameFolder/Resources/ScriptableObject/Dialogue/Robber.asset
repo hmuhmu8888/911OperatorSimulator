@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c33f766b8e3c571438e8ac1e09370f01, type: 3}
+  m_Name: Robber
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  dialogueLines:
+  - hello
+  - i need Police right now!
+  - i'm at ** ****** (+3)
+  - there is a robber here! (+1)
+  - no, no one (+1)
+  - thanks!
+  - '[CALL ENDED]'
+  - cuz' there is a robber here! (-1)
+  - i'm at ** ****** (+3)
+  - no, no one (+1)
+  - ...?
+  - YOU ***** ****** !!! (-30)
+  - '[CALL ENDED]'
+  - thanks! (-3)
+  - '[CALL ENDED]'
+  - no, no one (-1)
+  - i'm at ** ****** (+3)
+  - hello?
+  - '...i''m at ** ****** '
+  - '[CALL ENDED]'
+  choises:
+  - dialogueIndex: 1
+    choises:
+    - where are you?
+    - why do you need Police?
+    - no, why would I send the Police to you?
+    - ok, i'll send Police right now
+    nextDialogueIndexes: 02000000070000000a0000000d000000
+  - dialogueIndex: 2
+    choises:
+    - what's happened there?
+    - ok, i'll send Police right now
+    nextDialogueIndexes: 0300000005000000
+  - dialogueIndex: 3
+    choises:
+    - is there anyone injured?
+    - ok, i'll send Police right now
+    nextDialogueIndexes: 0400000005000000
+  - dialogueIndex: 4
+    choises:
+    - ok, i'll send Police right now
+    nextDialogueIndexes: 05000000
+  - dialogueIndex: 7
+    choises:
+    - where are you?
+    - is there anyone injured?
+    - ok, i'll send Police right now
+    nextDialogueIndexes: 080000000f0000000d000000
+  - dialogueIndex: 8
+    choises:
+    - is there anyone injured?
+    - ok, i'll send Police right now
+    nextDialogueIndexes: 0900000005000000
+  - dialogueIndex: 9
+    choises:
+    - ok, i'll send Police right now
+    nextDialogueIndexes: 05000000
+  - dialogueIndex: 15
+    choises:
+    - where are you?
+    - ok, i'll send Police right now
+    nextDialogueIndexes: 100000000d000000
+  - dialogueIndex: 16
+    choises:
+    - ok, i'll send Police right now
+    nextDialogueIndexes: 05000000
+  - dialogueIndex: 14
+    choises:
+    - '[CALL BACK]'
+    nextDialogueIndexes: 11000000
+  - dialogueIndex: 17
+    choises:
+    - sorry, where are you?
+    nextDialogueIndexes: 12000000
+  - dialogueIndex: 16
+    choises:
+    - ok, thanks
+    nextDialogueIndexes: 13000000
+  typingSpeed: 0.05
+  voicePitch: 1
+  voiceSound: {fileID: 0}
+  autoProgressLines: 0101010101010001010101010001010101010100
+  autoProgressDelay: 1.5
+  isAddress: 0000010000000000010000000000000001000100
+  plusReputation: 0000000101000000000100000000000000000000
+  minusReputation: 0000000000000001000000000000000100000000
+  isBad: 0000000000000000000000010000000000000000
+  noAddress: 0000000000000000000000000001000000000000
+  hangUp: 0000000000000000000000000000000000000000

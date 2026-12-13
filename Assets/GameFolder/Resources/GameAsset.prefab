@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7580272483464287668
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8732559873228115959}
+  - component: {fileID: 8796991795304544430}
+  m_Layer: 0
+  m_Name: GameAsset
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8732559873228115959
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7580272483464287668}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.23483, y: -0.82813, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8796991795304544430
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7580272483464287668}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 363c8327801afde48b5eaa2717b8dcd8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameAsset
+  OnPatrol: {fileID: -3451382628841963714, guid: ca8491f57774dbd4f8ad276b30f41203, type: 3}
+  Standby: {fileID: -3897004605712845574, guid: fa813e23ebb52104884413fef2167fbb, type: 3}
+  OnRoute: {fileID: -4544801283230793870, guid: 3da36fc681db26e499b4f0052f0ec6dc, type: 3}
+  OnScene: {fileID: 3656184926526964660, guid: 5497c3b0f8ba71d4bb4319e0f1076468, type: 3}
+  PoliceCar: {fileID: -1001419927693318863, guid: 5f241d91158a21445a14b53781167d15, type: 3}
+  PoliceVan: {fileID: 8194543464723381363, guid: e5e2e8a079c65d2488831bd870ee0f4d, type: 3}
+  PoliceHelicopter: {fileID: 4567129164350973031, guid: fde4c1e57b72d704b9bbd34c73a247f6, type: 3}
+  MedicalCar: {fileID: -7981744113020079732, guid: a33049fe5fe9a314a9a15463dab8d925, type: 3}
+  Ambulance: {fileID: 6053844527251203986, guid: 5272c878a44c5de408aa4953e45c416a, type: 3}
+  MedicalHelicopter: {fileID: 868595592684803498, guid: ef39a3c3b5325bf4694d17ed990c649b, type: 3}
+  FireTruck: {fileID: 2232419940937260929, guid: d6ebeced3635ab44798f9b0ef372d153, type: 3}
+  FiremanHelicopter: {fileID: 666645878533930578, guid: ecf409f026281c2478a9be1853cc3d00, type: 3}
+  Police: {fileID: 6719721618550485961, guid: 91fa868440e0cbb45bf5020724a054d8, type: 3}
+  Medical: {fileID: 7257718821935781911, guid: 35e67d9e589689c43b0aef712f794907, type: 3}
+  Fire: {fileID: -877355430308487261, guid: b21e9ae436d4e2e48bc37c231e845d20, type: 3}
